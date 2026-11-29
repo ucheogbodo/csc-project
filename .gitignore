@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Secrets - never commit these
+.env
+
+# Logs and system files
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Build output (for the React app later)
+client/build/
+client/dist/
