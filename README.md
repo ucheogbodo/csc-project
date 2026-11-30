@@ -102,9 +102,9 @@ npm start         # starts the Express server
 
 | Member | Area |
 |---|---|
-| Uche Ogbodo | To be added |
-| Teammate 2 | To be added |
-| Teammate 3 | To be added |
+| Uche Ogbodo | Database Management & DevOps |
+| Vova Siedykh | Team Lead & Frontend |
+| Daniel Jackson | Server Management & Presenter |
 
 Each member's percentage of the work and specific tasks are listed in `ranking.html` (to be added).
 
