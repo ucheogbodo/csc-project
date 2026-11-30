@@ -120,7 +120,3 @@ Each member's percentage of the work and specific tasks are listed in `ranking.h
 | Login with sessions | To do |
 | React client | To do |
 | `ranking.html` and final report | To do |
-
-## Course Information
-
-DB Final Project, due and presented Thursday, December 3, 2026.
