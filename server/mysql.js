@@ -1,4 +1,5 @@
 /**
+ * Author: Uche Ogbodo
  * mysql.js: the single MySQL connection pool used by the whole API.
  *
  * The database is a MySQL 8 server running locally (on Windows, the
