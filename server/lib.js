@@ -1,4 +1,5 @@
 /**
+ * Author: Daniel Jackson
  * lib.js: small helpers shared by all routes.
  *   HttpError + shortcuts   throw these to send a clean JSON error
  *   validate(...)           zod request validation -> 400 with field errors
