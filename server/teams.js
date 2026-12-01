@@ -1,4 +1,5 @@
 /**
+ * Author: Daniel Jackson
  * teams.js: /api/teams. Teams, rosters and applications.
  *
  *   GET    /                          list (?search=&mine=1)
