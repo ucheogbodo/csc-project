@@ -1,4 +1,5 @@
-/** auth.jsx: Login and Register pages. */
+/** Author: Vova Siedykh
+auth.jsx: Login and Register pages. */
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { ErrorBox, Field, SubmitButton, rules, useAuth, useForm } from "./shared.jsx";
 
