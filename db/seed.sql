@@ -1,3 +1,5 @@
+-- Author: Uche Ogbodo
+-- AI Notice: I used an LLM of choice to help generate a password hash. This was a security vulnerability I encountered and wanted a way to safely store user passwords.
 -- Sample data. Run after schema_studio.sql, on empty tables.
 -- All seeded users share the test password: Password123! (bcrypt hash below).
 
