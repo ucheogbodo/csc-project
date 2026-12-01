@@ -1,4 +1,4 @@
-/**
+/** Author: Vova Siedykh
  * tournaments.jsx: tournament list, detail (registrations, approvals, seeds,
  * bracket generation), create/edit form, and the visual bracket.
  */
