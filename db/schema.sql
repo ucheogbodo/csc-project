@@ -1,3 +1,5 @@
+-- Author: Uche Ogbodo
+
 -- 1. USERS: everyone who has an account. The role decides what they can do.
 CREATE TABLE users (
   user_id INT AUTO_INCREMENT PRIMARY KEY,
