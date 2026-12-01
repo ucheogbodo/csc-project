@@ -1,8 +1,3 @@
-//*** Full name: [your full name]
-//*** Course title: [course title]
-//*** Submission date: December 3, 2026
-//*** Assignment number and purpose: Final Project - Express server for the e-sports tournament platform (reads from Google Cloud SQL)
-
 const express = require("express");
 const { pool } = require("./mysql");
 
