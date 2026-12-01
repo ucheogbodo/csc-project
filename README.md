@@ -71,11 +71,10 @@ cd csc-project
 
 In MySQL Workbench, connect to your local instance and run:
 
+This step is also Optional
 ```sql
 CREATE DATABASE esports_platform;
 
-
-*** OPTIONAL ***
 CREATE USER 'esports_app'@'localhost' IDENTIFIED BY 'choose-a-password';
 GRANT ALL PRIVILEGES ON esports_platform.* TO 'esports_app'@'localhost';
 
