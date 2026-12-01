@@ -1,0 +1,22 @@
+{
+  "name": "esports-tournament-server",
+  "version": "1.0.0",
+  "description": "Express server for the E-Sports Tournament Platform (DBMS final project)",
+  "main": "server.js",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "db:test": "node mysql.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "mysql2": "^3.26.0",
+    "zod": "^4.6.7"
+  }
+}
