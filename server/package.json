@@ -1,0 +1,34 @@
+{
+  "name": "esports-tournament-server",
+  "version": "1.0.0",
+  "description": "Express JSON API for the E-Sports Tournament Platform (local MySQL 8)",
+  "main": "server.js",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test.js",
+    "db:test": "node mysql.js",
+    "db:setup": "node setup-db.js",
+    "db:reset": "node setup-db.js --reset"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-mysql-session": "^3.0.3",
+    "express-rate-limit": "^8.7.5",
+    "express-session": "^1.19.0",
+    "helmet": "^8.3.0",
+    "mysql2": "^3.26.0",
+    "zod": "^4.6.7"
+  },
+  "overrides": {
+    "mysql2": "$mysql2"
+  }
+}
