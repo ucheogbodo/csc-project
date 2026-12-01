@@ -1,4 +1,5 @@
 /**
+ * Author: Daniel Jackson & Uche Ogbodo
  * server.js: Express API for the E-Sports Tournament Platform.
  *
  *   React (browser) --JSON--> Express (this app) --SQL--> MySQL 8 (local)
