@@ -1,4 +1,5 @@
-/** teams.jsx: team list, team detail (roster, apply, coach controls), create/edit form. */
+/** Author: Vova Siedykh
+teams.jsx: team list, team detail (roster, apply, coach controls), create/edit form. */
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import {
