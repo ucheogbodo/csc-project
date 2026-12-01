@@ -1,4 +1,5 @@
 /**
+ * Author: Daniel Jackson
  * Unit tests (no MySQL needed). Run: npm test
  *   1. Bracket logic: pure functions, plus whole tournaments (2..64 teams)
  *      played against an in-memory fake of the SQL the bracket code issues.
