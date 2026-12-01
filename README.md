@@ -104,7 +104,7 @@ npm start         # starts the Express server
 |---|---|
 | Uche Ogbodo | Database Management & DevOps |
 | Vova Siedykh | Team Lead & Frontend |
-| Daniel Jackson | Server Management & Presenter |
+| Daniel Jackson | Server Manager |
 
 Each member's percentage of the work and specific tasks are listed in `ranking.html` (to be added).
 
