@@ -1,4 +1,4 @@
-/** admin.jsx: admin-only pages: users & roles, and the audit log. */
+/** admin.jsx: admin-only pages: users & roles, and the audit log. author: Vova Siedykh */
 import { useEffect, useState } from "react";
 import { ErrorBox, Field, Loading, Pagination, SuccessBox, api, formatDateTime, qs, useApi, useAuth, useForm } from "./shared.jsx";
 
