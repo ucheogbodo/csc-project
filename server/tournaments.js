@@ -1,4 +1,5 @@
 /**
+ * Author: Daniel Jackson
  * tournaments.js: tournaments, registrations, seeds, brackets and results.
  *
  *   GET    /api/tournaments                       list (?status=)
