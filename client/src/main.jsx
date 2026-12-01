@@ -1,4 +1,4 @@
-/**
+/** Author: Vova Siedykh
  * main.jsx: entry point. App shell (nav + routes), route protection,
  * the dashboard and the 404 page. Feature pages live in auth.jsx,
  * teams.jsx, tournaments.jsx and admin.jsx.
