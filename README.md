@@ -7,14 +7,14 @@ DBMS final project (Fall 2026). This is a 3-tier web app where players join team
 ```
 ┌────────────────────┐   JSON over HTTP    ┌─────────────────────┐   SQL (mysql2)   ┌──────────────────────┐
 │ React 18 + Vite    │  ───────────────▶  │ Node.js + Express 5 │  ─────────────▶ │ MySQL 8 (local)      │
-│ client2/ :5173     │  session cookie    │ server/ :3000       │  localhost:3306  │ Windows service      │
+│ client/ :5173     │  session cookie    │ server/ :3000       │  localhost:3306  │ Windows service      │
 │ (presentation)     │  ◀───────────────  │ (logic)             │  ◀─────────────  │ "MySQL80" (data)     │
 └────────────────────┘                    └─────────────────────┘                  └──────────────────────┘
 ```
 
 | Tier | Technology | Folder |
 |---|---|---|
-| Presentation | React 18, React Router, Vite, plain CSS | `client2/` |
+| Presentation | React 18, React Router, Vite, plain CSS | `client/` |
 | Logic | Node.js 18+, Express 5, express-session, zod, bcrypt | `server/` |
 | Data | MySQL 8 (local) | `db/` |
 
@@ -40,7 +40,7 @@ csc-project/
 │   ├── setup-db.js        npm run db:setup / db:reset
 │   ├── test.js            unit tests (no DB needed)
 │   └── .env.example
-└── client2/
+└── client/
     ├── index.html
     ├── vite.config.js     dev server; forwards /api → :3000
     └── src/
@@ -68,7 +68,7 @@ csc-project/
 ```powershell
 cd server
 npm install
-cd ..\client2
+cd ..\client
 npm install
 ```
 
@@ -123,7 +123,7 @@ npm start            # API on http://localhost:3000 (check http://localhost:3000
 In a second terminal:
 
 ```powershell
-cd client2
+cd client
 npm run dev          # open http://localhost:5173
 ```
 
@@ -147,8 +147,8 @@ Use `npm run dev` in `server/` instead of `npm start` to auto-reload the API whe
 | server | `npm run db:reset` | Drop and rebuild the database (asks for `yes`, local only) |
 | server | `npm run db:test` | Test the database connection (same as `node mysql.js`) |
 | server | `npm test` | Unit tests for the bracket logic and the setup script (no DB needed) |
-| client2 | `npm run dev` | Vite dev server on :5173 |
-| client2 | `npm run build` | Production build into `client2/dist` |
+| client | `npm run dev` | Vite dev server on :5173 |
+| client | `npm run build` | Production build into `client/dist` |
 
 ## Demo accounts
 
