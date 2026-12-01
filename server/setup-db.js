@@ -1,4 +1,5 @@
 /**
+ * Author: Daniel Jackson
  * setup-db.js: one-command setup of the local MySQL database.
  *
  *   npm run db:setup   create database + app user (if missing), load schema.sql
