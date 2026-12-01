@@ -1,4 +1,4 @@
-/**
+/** Author: Vova Siedykh
  * shared.jsx: everything the pages share.
  *   api / qs            fetch wrapper for the Express API (sends the session cookie)
  *   AuthProvider/useAuth  who is logged in (restored from /api/auth/me on load)
