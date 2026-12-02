@@ -316,7 +316,7 @@ export function BracketPage() {
                 </div>
             </header>
             <SuccessBox>{notice}</SuccessBox>
-            {champion && <div className="champion-banner" role="status"><span aria-hidden="true">🏆</span> Champion: <Link to={`/teams/${champion.id}`}>{champion.name}</Link></div>}
+            {champion && <div className="champion-banner" role="status">Champion: <Link to={`/teams/${champion.id}`}>{champion.name}</Link></div>}
 
             {rounds.length === 0 ? <Empty title="No bracket yet">A moderator generates it once registrations are approved.</Empty> : (
                 <div className="bracket-scroll" tabIndex={0} aria-label="Tournament bracket (scrolls horizontally)">
